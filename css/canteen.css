@@ -1,0 +1,68 @@
+/* =========================================================================
+   Module Specific Styles 
+   ========================================================================= */
+
+/* Utilities */
+.w-100 { width: 100%; }
+.mt-2 { margin-top: 0.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+.bg-success { background-color: var(--success); }
+.bg-warning { background-color: var(--warning); }
+.bg-primary { background-color: var(--primary); }
+
+/* Canteen Grid */
+.canteen-categories {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+.food-card {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+.food-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+.food-img {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+}
+.food-details {
+    padding: 1.25rem;
+}
+.food-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+.food-header h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.price {
+    font-weight: 700;
+    color: var(--primary);
+    background-color: var(--primary-op);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+}
+.food-details p {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+

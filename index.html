@@ -12,7 +12,8 @@
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/modules.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    
 </head>
 <body>
     <div class="app-container">
@@ -26,44 +27,44 @@
             <nav class="sidebar-nav">
                 <ul class="nav-list">
                     <li class="nav-item">
-                        <a href="#" class="nav-link active" data-target="dashboard">
+                        <a href="index.html" class="nav-link active">
                             <i class="ph ph-squares-four"></i>
                             <span>Dashboard</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="attendance">
+                        <a href="attendance.html" class="nav-link">
                             <i class="ph ph-calendar-check"></i>
                             <span>Attendance</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="canteen">
+                        <a href="canteen.html" class="nav-link">
                             <i class="ph ph-coffee"></i>
                             <span>Canteen</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="results">
+                        <a href="results.html" class="nav-link">
                             <i class="ph ph-exam"></i>
                             <span>Results</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="fees">
+                        <a href="fees.html" class="nav-link">
                             <i class="ph ph-receipt"></i>
                             <span>Fees</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="library">
+                        <a href="library.html" class="nav-link">
                             <i class="ph ph-books"></i>
                             <span>Library</span>
                         </a>
                     </li>
                     <div class="nav-divider"></div>
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="announcements">
+                        <a href="announcements.html" class="nav-link">
                             <i class="ph ph-megaphone"></i>
                             <span>Announcements</span>
                         </a>
@@ -74,7 +75,7 @@
             <div class="sidebar-footer">
                 <ul class="nav-list">
                     <li class="nav-item">
-                        <a href="#" class="nav-link" data-target="settings">
+                        <a href="settings.html" class="nav-link">
                             <i class="ph ph-gear"></i>
                             <span>Settings</span>
                         </a>
@@ -108,21 +109,20 @@
                         <i class="ph ph-bell"></i>
                         <span class="badge">3</span>
                     </button>
-                    <div class="user-profile">
+                    <a href="profile.html" class="user-profile">
                         <img src="https://ui-avatars.com/api/?name=Alex+Student&background=random" alt="User Profile" class="avatar">
                         <div class="user-info">
                             <span class="user-name">Alex Smith</span>
                             <span class="user-role">Student</span>
                         </div>
                         <i class="ph ph-caret-down"></i>
-                    </div>
+                    </a>
                 </div>
             </header>
 
             <!-- Dynamic Views Container -->
             <div class="content-container">
                 
-                <!-- DASHBOARD VIEW -->
                 <section id="dashboard" class="view-section active">
                     <div class="page-header">
                         <div>
@@ -227,398 +227,6 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </section>
-
-                <!-- ATTENDANCE VIEW -->
-                <section id="attendance" class="view-section">
-                    <div class="page-header">
-                        <div>
-                            <h1 class="page-title">Attendance Overview</h1>
-                            <p class="page-subtitle">Track your presence across all subjects.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="metrics-grid">
-                        <div class="metric-card primary" style="align-items: center; text-align: center; justify-content: center; gap: 0.5rem;">
-                            <div class="progress-circle" data-percent="85">
-                                <svg viewBox="0 0 36 36" class="circular-chart primary">
-                                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                                    <path class="circle" stroke-dasharray="85, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
-                                    <text x="18" y="20.35" class="percentage">85%</text>
-                                </svg>
-                            </div>
-                            <p style="font-weight: 600; color: var(--text-main);">Overall Attendance</p>
-                        </div>
-                        <div class="metric-card info" style="justify-content: center;">
-                            <div class="card-icon"><i class="ph ph-check-circle"></i></div>
-                            <div class="card-content">
-                                <h3>142</h3>
-                                <p>Classes Attended</p>
-                            </div>
-                        </div>
-                        <div class="metric-card warning" style="justify-content: center;">
-                            <div class="card-icon"><i class="ph ph-x-circle"></i></div>
-                            <div class="card-content">
-                                <h3>12</h3>
-                                <p>Classes Missed</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="panel">
-                        <div class="panel-header">
-                            <h2>Subject Breakdown</h2>
-                        </div>
-                        <div class="subject-list">
-                            <div class="subject-item">
-                                <div class="subject-info">
-                                    <h4>Advanced Mathematics</h4>
-                                    <span>Prof. Davis • 45/50 Classes</span>
-                                </div>
-                                <div class="progress-wrapper">
-                                    <div class="progress-info">
-                                        <span class="status good">Good</span>
-                                        <span>90%</span>
-                                    </div>
-                                    <div class="progress-bar"><div class="progress-fill bg-success" style="width: 90%;"></div></div>
-                                </div>
-                            </div>
-                            <div class="subject-item">
-                                <div class="subject-info">
-                                    <h4>Computer Architecture</h4>
-                                    <span>Prof. Williams • 38/50 Classes</span>
-                                </div>
-                                <div class="progress-wrapper">
-                                    <div class="progress-info">
-                                        <span class="status warning">Warning</span>
-                                        <span>76%</span>
-                                    </div>
-                                    <div class="progress-bar"><div class="progress-fill bg-warning" style="width: 76%;"></div></div>
-                                </div>
-                            </div>
-                            <div class="subject-item">
-                                <div class="subject-info">
-                                    <h4>Data Structures</h4>
-                                    <span>Prof. Smith • 48/50 Classes</span>
-                                </div>
-                                <div class="progress-wrapper">
-                                    <div class="progress-info">
-                                        <span class="status excellent">Excellent</span>
-                                        <span>96%</span>
-                                    </div>
-                                    <div class="progress-bar"><div class="progress-fill bg-primary" style="width: 96%;"></div></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- CANTEEN VIEW -->
-                <section id="canteen" class="view-section">
-                    <div class="page-header">
-                        <div>
-                            <h1 class="page-title">Canteen Pre-ordering</h1>
-                            <p class="page-subtitle">Skip the queue, order ahead for breaks.</p>
-                        </div>
-                        <div class="search-bar" style="width: 250px;">
-                            <i class="ph ph-magnifying-glass"></i>
-                            <input type="text" placeholder="Search menu...">
-                        </div>
-                    </div>
-                    
-                    <div class="canteen-categories">
-                        <button class="btn btn-sm">All Items</button>
-                        <button class="btn btn-sm outline">Meals</button>
-                        <button class="btn btn-sm outline">Snacks</button>
-                        <button class="btn btn-sm outline">Beverages</button>
-                    </div>
-
-                    <div class="food-grid">
-                        <div class="food-card">
-                            <div class="food-img" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60');"></div>
-                            <div class="food-details">
-                                <div class="food-header">
-                                    <h4>Classic Burger Meal</h4>
-                                    <span class="price">$5.99</span>
-                                </div>
-                                <p>Beef patty, cheese, fries & drink</p>
-                                <button class="btn btn-sm w-100 mt-2">Add to Order</button>
-                            </div>
-                        </div>
-                        <div class="food-card">
-                            <div class="food-img" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60');"></div>
-                            <div class="food-details">
-                                <div class="food-header">
-                                    <h4>Healthy Salad Bowl</h4>
-                                    <span class="price">$6.50</span>
-                                </div>
-                                <p>Mixed greens, quinoa, grilled chicken</p>
-                                <button class="btn btn-sm w-100 mt-2">Add to Order</button>
-                            </div>
-                        </div>
-                        <div class="food-card">
-                            <div class="food-img" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60');"></div>
-                            <div class="food-details">
-                                <div class="food-header">
-                                    <h4>Iced Latte</h4>
-                                    <span class="price">$3.00</span>
-                                </div>
-                                <p>Espresso, milk, ice</p>
-                                <button class="btn btn-sm w-100 mt-2">Add to Order</button>
-                            </div>
-                        </div>
-                        <div class="food-card">
-                            <div class="food-img" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60');"></div>
-                            <div class="food-details">
-                                <div class="food-header">
-                                    <h4>Pepperoni Pizza Slice</h4>
-                                    <span class="price">$2.50</span>
-                                </div>
-                                <p>Classic pepperoni slice with extra cheese</p>
-                                <button class="btn btn-sm w-100 mt-2">Add to Order</button>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- RESULTS VIEW -->
-                <section id="results" class="view-section">
-                    <div class="page-header">
-                        <div>
-                            <h1 class="page-title">Academic Results</h1>
-                            <p class="page-subtitle">Fall Semester - Mid-Terms</p>
-                        </div>
-                        <button class="btn outline"><i class="ph ph-download-simple"></i> Download Transcript</button>
-                    </div>
-                    
-                    <div class="metrics-grid">
-                        <div class="metric-card primary" style="justify-content: center;">
-                            <div class="card-icon"><i class="ph ph-student"></i></div>
-                            <div class="card-content">
-                                <h3>3.8</h3>
-                                <p>Current GPA</p>
-                            </div>
-                        </div>
-                        <div class="metric-card info" style="justify-content: center;">
-                            <div class="card-icon"><i class="ph ph-books"></i></div>
-                            <div class="card-content">
-                                <h3>18</h3>
-                                <p>Credits Earned</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="panel">
-                        <div class="panel-header">
-                            <h2>Subject Marks & Grades</h2>
-                        </div>
-                        <div class="table-responsive">
-                            <table class="data-table">
-                                <thead>
-                                    <tr>
-                                        <th>Subject Code</th>
-                                        <th>Subject Name</th>
-                                        <th>Credits</th>
-                                        <th>Marks</th>
-                                        <th>Grade</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>MTH301</td>
-                                        <td>Advanced Mathematics</td>
-                                        <td>4</td>
-                                        <td>92/100</td>
-                                        <td><span class="grade-badge A">A</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td>CS401</td>
-                                        <td>Computer Architecture</td>
-                                        <td>4</td>
-                                        <td>78/100</td>
-                                        <td><span class="grade-badge B">B+</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td>CS302</td>
-                                        <td>Data Structures</td>
-                                        <td>3</td>
-                                        <td>88/100</td>
-                                        <td><span class="grade-badge A">A-</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td>ENG201</td>
-                                        <td>Technical Writing</td>
-                                        <td>2</td>
-                                        <td>95/100</td>
-                                        <td><span class="grade-badge A">A+</span></td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- FEES VIEW -->
-                <section id="fees" class="view-section">
-                    <div class="page-header">
-                        <div>
-                            <h1 class="page-title">Fee Management</h1>
-                            <p class="page-subtitle">Track your payments and due invoices.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="metrics-grid">
-                        <div class="metric-card warning">
-                            <div class="card-icon"><i class="ph ph-warning-circle"></i></div>
-                            <div class="card-content">
-                                <h3>$1,200.00</h3>
-                                <p>Total Due</p>
-                            </div>
-                            <button class="btn btn-sm w-100 mt-2">Pay Outstanding Balance</button>
-                        </div>
-                        <div class="metric-card success">
-                            <div class="card-icon" style="background-color: var(--success-bg); color: var(--success);"><i class="ph ph-check-circle"></i></div>
-                            <div class="card-content">
-                                <h3>$4,500.00</h3>
-                                <p>Paid this Semester</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="panel">
-                        <div class="panel-header">
-                            <h2>Payment History & Due Invoices</h2>
-                        </div>
-                        <div class="table-responsive">
-                            <table class="data-table">
-                                <thead>
-                                    <tr>
-                                        <th>Invoice ID</th>
-                                        <th>Description</th>
-                                        <th>Date/Due</th>
-                                        <th>Amount</th>
-                                        <th>Status</th>
-                                        <th>Action</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>INV-2026-042</td>
-                                        <td>Tuition Fee (Installment 2)</td>
-                                        <td>Oct 30, 2026</td>
-                                        <td>$1,200.00</td>
-                                        <td><span class="status warning">Due</span></td>
-                                        <td><button class="btn btn-sm outline">Pay</button></td>
-                                    </tr>
-                                    <tr>
-                                        <td>INV-2026-021</td>
-                                        <td>Tuition Fee (Installment 1)</td>
-                                        <td>Sep 01, 2026</td>
-                                        <td>$1,200.00</td>
-                                        <td><span class="status success">Paid</span></td>
-                                        <td><button class="btn btn-sm outline"><i class="ph ph-download-simple"></i> Receipt</button></td>
-                                    </tr>
-                                    <tr>
-                                        <td>INV-2026-005</td>
-                                        <td>Semester Registration Fee</td>
-                                        <td>Aug 15, 2026</td>
-                                        <td>$3,300.00</td>
-                                        <td><span class="status success">Paid</span></td>
-                                        <td><button class="btn btn-sm outline"><i class="ph ph-download-simple"></i> Receipt</button></td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- LIBRARY VIEW -->
-                <section id="library" class="view-section">
-                    <div class="page-header">
-                        <div>
-                            <h1 class="page-title">Library Access</h1>
-                            <p class="page-subtitle">Search, reserve, and track issued books.</p>
-                        </div>
-                        <div class="search-bar" style="width: 300px;">
-                            <i class="ph ph-magnifying-glass"></i>
-                            <input type="text" placeholder="Search title, author, ISBN...">
-                        </div>
-                    </div>
-                    
-                    <div class="panel mb-4">
-                        <div class="panel-header">
-                            <h2>Currently Issued to You</h2>
-                        </div>
-                        <div class="library-grid">
-                            <div class="book-card">
-                                <div class="book-cover" style="background-color: var(--primary-light);">
-                                    <i class="ph-fill ph-book-open"></i>
-                                </div>
-                                <div class="book-details">
-                                    <h4>Design Patterns</h4>
-                                    <p>Erich Gamma</p>
-                                    <div class="due-date warning">Due in 2 days</div>
-                                    <button class="btn btn-sm outline w-100 mt-2">Renew Book</button>
-                                </div>
-                            </div>
-                            <div class="book-card">
-                                <div class="book-cover" style="background-color: var(--accent);">
-                                    <i class="ph-fill ph-book-open"></i>
-                                </div>
-                                <div class="book-details">
-                                    <h4>Clean Code</h4>
-                                    <p>Robert C. Martin</p>
-                                    <div class="due-date">Due in 14 days</div>
-                                    <button class="btn btn-sm outline w-100 mt-2">Renew Book</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="panel">
-                        <div class="panel-header">
-                            <h2>Recommended Resources</h2>
-                        </div>
-                        <div class="library-list">
-                            <div class="library-item">
-                                <div class="lib-icon"><i class="ph ph-file-pdf"></i></div>
-                                <div class="lib-info">
-                                    <h4>Introduction to Algorithms (PDF)</h4>
-                                    <p>Thomas H. Cormen • E-Book</p>
-                                </div>
-                                <button class="btn btn-sm"><i class="ph ph-download-simple"></i> Download</button>
-                            </div>
-                            <div class="library-item">
-                                <div class="lib-icon"><i class="ph ph-book"></i></div>
-                                <div class="lib-info">
-                                    <h4>Modern Operating Systems</h4>
-                                    <p>Andrew S. Tanenbaum • Physical Book</p>
-                                </div>
-                                <span class="status success">Available (3 Copies)</span>
-                                <button class="btn btn-sm outline">Reserve</button>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                
-                 <!-- ANNOUNCEMENTS VIEW -->
-                <section id="announcements" class="view-section">
-                    <div class="page-header">
-                        <h1 class="page-title">Announcements</h1>
-                    </div>
-                    <div class="placeholder-content">
-                        <p>Module to be completed in the next task.</p>
-                    </div>
-                </section>
-
-                <!-- SETTINGS VIEW -->
-                <section id="settings" class="view-section">
-                    <div class="page-header">
-                        <h1 class="page-title">Settings</h1>
-                    </div>
-                    <div class="placeholder-content">
-                        <p>Module to be completed in the next task.</p>
                     </div>
                 </section>
 

@@ -1,0 +1,51 @@
+/* =========================================================================
+   Module Specific Styles 
+   ========================================================================= */
+
+/* Utilities */
+.w-100 { width: 100%; }
+.mt-2 { margin-top: 0.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+.bg-success { background-color: var(--success); }
+.bg-warning { background-color: var(--warning); }
+.bg-primary { background-color: var(--primary); }
+
+/* Data Tables (Results & Fees) */
+.table-responsive {
+    overflow-x: auto;
+}
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+.data-table th, .data-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+.data-table th {
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    background-color: var(--bg-main);
+}
+.data-table tbody tr:hover {
+    background-color: var(--bg-surface-hover);
+}
+.data-table td {
+    font-size: 0.95rem;
+    vertical-align: middle;
+}
+.grade-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.grade-badge.A { background-color: rgba(16, 185, 129, 0.15); color: #047857; }
+.grade-badge.B { background-color: rgba(59, 130, 246, 0.15); color: #1d4ed8; }
+

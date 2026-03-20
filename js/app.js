@@ -5,42 +5,8 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Select elements
     const navLinks = document.querySelectorAll('.sidebar-nav .nav-link:not(.logout-link)');
-    const viewSections = document.querySelectorAll('.view-section');
     const menuToggle = document.querySelector('.menu-toggle');
     const sidebar = document.querySelector('.sidebar');
-
-    // Make navigation links interactive
-    navLinks.forEach(link => {
-        link.addEventListener('click', (e) => {
-            e.preventDefault();
-            
-            // Remove active class from all links
-            navLinks.forEach(l => l.classList.remove('active'));
-            // Add active class to clicked link
-            link.classList.add('active');
-
-            // Find the target view ID
-            const targetId = link.getAttribute('data-target');
-            
-            if (targetId) {
-                // Hide all views
-                viewSections.forEach(view => {
-                    view.classList.remove('active');
-                });
-                
-                // Show the target view
-                const targetView = document.getElementById(targetId);
-                if (targetView) {
-                    targetView.classList.add('active');
-                }
-            }
-
-            // If on mobile, close sidebar after clicking
-            if (window.innerWidth <= 768) {
-                sidebar.classList.remove('open');
-            }
-        });
-    });
 
     // Mobile Menu Toggle
     if (menuToggle && sidebar) {

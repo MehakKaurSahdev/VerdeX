@@ -1,0 +1,94 @@
+/* =========================================================================
+   Module Specific Styles 
+   ========================================================================= */
+
+/* Utilities */
+.w-100 { width: 100%; }
+.mt-2 { margin-top: 0.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+.bg-success { background-color: var(--success); }
+.bg-warning { background-color: var(--warning); }
+.bg-primary { background-color: var(--primary); }
+
+/* SVG Circular Progress */
+.circular-chart {
+    display: block;
+    margin: 0 auto;
+    max-width: 120px;
+    max-height: 120px;
+}
+.circle-bg {
+    fill: none;
+    stroke: var(--bg-surface-hover);
+    stroke-width: 3.8;
+}
+.circle {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    animation: progress 1s ease-out forwards;
+}
+.circular-chart.primary .circle {
+    stroke: var(--primary);
+}
+.percentage {
+    fill: var(--text-main);
+    font-family: inherit;
+    font-size: 0.5em;
+    font-weight: 700;
+    text-anchor: middle;
+}
+@keyframes progress {
+    0% { stroke-dasharray: 0, 100; }
+}
+
+/* Subject List (Attendance) */
+.subject-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.subject-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.subject-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.subject-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+.subject-info span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+.progress-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+.status.good, .status.success { color: var(--success); }
+.status.warning { color: var(--warning); }
+.status.excellent, .status.primary { color: var(--primary); }
+.progress-bar {
+    height: 8px;
+    background-color: var(--bg-surface-hover);
+    border-radius: 999px;
+    overflow: hidden;
+}
+.progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 1s ease;
+}
+

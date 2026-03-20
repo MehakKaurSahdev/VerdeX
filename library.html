@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdex | Student Super-App</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/library.css">
+    
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="ph-fill ph-leaf logo-icon"></i>
+                <span class="logo-text">Verdex</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">
+                            <i class="ph ph-squares-four"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="attendance.html" class="nav-link">
+                            <i class="ph ph-calendar-check"></i>
+                            <span>Attendance</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="canteen.html" class="nav-link">
+                            <i class="ph ph-coffee"></i>
+                            <span>Canteen</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="results.html" class="nav-link">
+                            <i class="ph ph-exam"></i>
+                            <span>Results</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="fees.html" class="nav-link">
+                            <i class="ph ph-receipt"></i>
+                            <span>Fees</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="library.html" class="nav-link active">
+                            <i class="ph ph-books"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <div class="nav-divider"></div>
+                    <li class="nav-item">
+                        <a href="announcements.html" class="nav-link">
+                            <i class="ph ph-megaphone"></i>
+                            <span>Announcements</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="settings.html" class="nav-link">
+                            <i class="ph ph-gear"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link logout-link">
+                            <i class="ph ph-sign-out"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content Wrapper -->
+        <main class="main-wrapper">
+            <!-- Top Navbar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" aria-label="Toggle Menu">
+                        <i class="ph ph-list"></i>
+                    </button>
+                    <div class="search-bar">
+                        <i class="ph ph-magnifying-glass"></i>
+                        <input type="text" placeholder="Search for anything...">
+                    </div>
+                </div>
+                
+                <div class="topbar-right">
+                    <button class="icon-btn" aria-label="Notifications">
+                        <i class="ph ph-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <a href="profile.html" class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Alex+Student&background=random" alt="User Profile" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Alex Smith</span>
+                            <span class="user-role">Student</span>
+                        </div>
+                        <i class="ph ph-caret-down"></i>
+                    </a>
+                </div>
+            </header>
+
+            <!-- Dynamic Views Container -->
+            <div class="content-container">
+                
+                <section id="library" class="view-section active">
+                    <div class="page-header">
+                        <div>
+                            <h1 class="page-title">Library Access</h1>
+                            <p class="page-subtitle">Search, reserve, and track issued books.</p>
+                        </div>
+                        <div class="search-bar" style="width: 300px;">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search title, author, ISBN...">
+                        </div>
+                    </div>
+                    
+                    <div class="panel mb-4">
+                        <div class="panel-header">
+                            <h2>Currently Issued to You</h2>
+                        </div>
+                        <div class="library-grid">
+                            <div class="book-card">
+                                <div class="book-cover" style="background-color: var(--primary-light);">
+                                    <i class="ph-fill ph-book-open"></i>
+                                </div>
+                                <div class="book-details">
+                                    <h4>Design Patterns</h4>
+                                    <p>Erich Gamma</p>
+                                    <div class="due-date warning">Due in 2 days</div>
+                                    <button class="btn btn-sm outline w-100 mt-2">Renew Book</button>
+                                </div>
+                            </div>
+                            <div class="book-card">
+                                <div class="book-cover" style="background-color: var(--accent);">
+                                    <i class="ph-fill ph-book-open"></i>
+                                </div>
+                                <div class="book-details">
+                                    <h4>Clean Code</h4>
+                                    <p>Robert C. Martin</p>
+                                    <div class="due-date">Due in 14 days</div>
+                                    <button class="btn btn-sm outline w-100 mt-2">Renew Book</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>Recommended Resources</h2>
+                        </div>
+                        <div class="library-list">
+                            <div class="library-item">
+                                <div class="lib-icon"><i class="ph ph-file-pdf"></i></div>
+                                <div class="lib-info">
+                                    <h4>Introduction to Algorithms (PDF)</h4>
+                                    <p>Thomas H. Cormen • E-Book</p>
+                                </div>
+                                <button class="btn btn-sm"><i class="ph ph-download-simple"></i> Download</button>
+                            </div>
+                            <div class="library-item">
+                                <div class="lib-icon"><i class="ph ph-book"></i></div>
+                                <div class="lib-info">
+                                    <h4>Modern Operating Systems</h4>
+                                    <p>Andrew S. Tanenbaum • Physical Book</p>
+                                </div>
+                                <span class="status success">Available (3 Copies)</span>
+                                <button class="btn btn-sm outline">Reserve</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
